@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+openai
+qdrant-client
+pydantic
+pydantic-settings
+tenacity
+tiktoken
+markdown
+sqlalchemy
+jinja2
+python-multipart
